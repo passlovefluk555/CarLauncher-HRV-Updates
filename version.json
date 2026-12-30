@@ -1,6 +1,6 @@
 {
-    "versionCode":  86,
-    "versionName":  "0.7.79",
-    "notes":  "• เพิ่มหน้า โชว์รูมรถ (Car Showroom) เต็มจอแบบการ์ดรูปรถจริง 3 คอลัมน์\n• รองรับแถบแยกยี่ห้อรถอัตโนมัติ เตรียมพร้อมสำหรับเพิ่มรถหลายรุ่น/หลายยี่ห้อในอนาคต",
-    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.79/CarLauncher.apk"
+    "versionCode":  87,
+    "versionName":  "0.7.80",
+    "notes":  "• เพิ่มภาพสีแท้โรงงาน (HD Studio) ครบ 7 สีสำหรับ Honda HR-V RS 2025 ทั้งมุมจอดและมุมท้ายตอนขับขี่!\n• สีที่รองรับ: ขาวมุก, แดง RS, เทาเข้ม, ดำมุก, กากีแซน, เทาอ่อน, โรสโกลด์ (มีสัญลักษณ์ ★ กำกับ)",
+    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.80/CarLauncher.apk"
 }
