@@ -1,6 +1,6 @@
 {
-    "versionCode":  85,
-    "versionName":  "0.7.78",
-    "notes":  "• เพิ่มรูปแบบการ์ดฝุ่น PM2.5 ให้เลือก 4 แบบ (คลาสสิก / วงแหวนมาตรวัด / แถบสี AQI / การ์ดสีสถานะ)\n• เพิ่มรูปแบบการ์ดทริปให้เลือก 4 แบบ (คลาสสิก / แยกช่องข้อมูล / วงแหวนความเร็วเฉลี่ย / สปอร์ต HUD)\n• กดค้างที่การ์ดฝุ่นหรือทริปเพื่อเปลี่ยนรูปแบบและปรับความโปร่งแสงได้ทันที",
-    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.78/CarLauncher.apk"
+    "versionCode":  86,
+    "versionName":  "0.7.79",
+    "notes":  "• เพิ่มหน้า โชว์รูมรถ (Car Showroom) เต็มจอแบบการ์ดรูปรถจริง 3 คอลัมน์\n• รองรับแถบแยกยี่ห้อรถอัตโนมัติ เตรียมพร้อมสำหรับเพิ่มรถหลายรุ่น/หลายยี่ห้อในอนาคต",
+    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.79/CarLauncher.apk"
 }
