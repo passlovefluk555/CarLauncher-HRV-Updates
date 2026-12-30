@@ -1,0 +1,6 @@
+{
+    "versionCode":  84,
+    "versionName":  "0.7.77",
+    "notes":  "• เพิ่มระบบอัปเดตออนไลน์อัตโนมัติ (OTA Update) ฟรี\n• แผนที่สไตล์ Tesla ขอบฟุ้งโปร่งใส (โหมดสว่าง/มืด)\n• Audio Spectrum (3 รูปแบบ) \u0026 กล่อง OBD2 กดพับซ่อนได้\n• ถนน 3D โค้งตามพวงมาลัยจริง + ความเร็วจาก CANBUS",
+    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.77/CarLauncher.apk"
+}
