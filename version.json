@@ -1,6 +1,6 @@
 {
-    "versionCode":  84,
-    "versionName":  "0.7.77",
-    "notes":  "• เพิ่มระบบอัปเดตออนไลน์อัตโนมัติ (OTA Update) ฟรี\n• แผนที่สไตล์ Tesla ขอบฟุ้งโปร่งใส (โหมดสว่าง/มืด)\n• Audio Spectrum (3 รูปแบบ) \u0026 กล่อง OBD2 กดพับซ่อนได้\n• ถนน 3D โค้งตามพวงมาลัยจริง + ความเร็วจาก CANBUS",
-    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.77/CarLauncher.apk"
+    "versionCode":  85,
+    "versionName":  "0.7.78",
+    "notes":  "• เพิ่มรูปแบบการ์ดฝุ่น PM2.5 ให้เลือก 4 แบบ (คลาสสิก / วงแหวนมาตรวัด / แถบสี AQI / การ์ดสีสถานะ)\n• เพิ่มรูปแบบการ์ดทริปให้เลือก 4 แบบ (คลาสสิก / แยกช่องข้อมูล / วงแหวนความเร็วเฉลี่ย / สปอร์ต HUD)\n• กดค้างที่การ์ดฝุ่นหรือทริปเพื่อเปลี่ยนรูปแบบและปรับความโปร่งแสงได้ทันที",
+    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.78/CarLauncher.apk"
 }
