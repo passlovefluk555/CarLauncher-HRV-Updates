@@ -1,6 +1,6 @@
 {
-    "versionCode":  87,
-    "versionName":  "0.7.80",
-    "notes":  "• เพิ่มภาพสีแท้โรงงาน (HD Studio) ครบ 7 สีสำหรับ Honda HR-V RS 2025 ทั้งมุมจอดและมุมท้ายตอนขับขี่!\n• สีที่รองรับ: ขาวมุก, แดง RS, เทาเข้ม, ดำมุก, กากีแซน, เทาอ่อน, โรสโกลด์ (มีสัญลักษณ์ ★ กำกับ)",
-    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.80/CarLauncher.apk"
+    "versionCode":  88,
+    "versionName":  "0.7.81",
+    "notes":  "• เพิ่มภาพท้ายตอนขับปกติ (ไฟเบรคดับ) แท้ครบ 7 สีสำหรับ Honda HR-V RS 2025\n• สลับไฟเบรคติด/ดับจริงแบบ Crossfade นุ่มนวลทั้ง 7 สีเวลาเบรคและออกตัว",
+    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.81/CarLauncher.apk"
 }
