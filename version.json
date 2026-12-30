@@ -1,6 +1,6 @@
 {
-    "versionCode":  88,
-    "versionName":  "0.7.81",
-    "notes":  "• เพิ่มภาพท้ายตอนขับปกติ (ไฟเบรคดับ) แท้ครบ 7 สีสำหรับ Honda HR-V RS 2025\n• สลับไฟเบรคติด/ดับจริงแบบ Crossfade นุ่มนวลทั้ง 7 สีเวลาเบรคและออกตัว",
-    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.81/CarLauncher.apk"
+    "versionCode":  89,
+    "versionName":  "0.7.82",
+    "notes":  "• ปรับขนาดตัวรถมุมท้ายของ Honda HR-V RS 2025 ทั้ง 7 สี (เบรค/ไม่เบรค) ให้ใหญ่เต็มเลนเท่ากับรุ่น E เป๊ะ 100%",
+    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.82/CarLauncher.apk"
 }
