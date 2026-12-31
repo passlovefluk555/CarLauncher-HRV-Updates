@@ -1,6 +1,6 @@
 {
-    "versionCode":  89,
-    "versionName":  "0.7.82",
-    "notes":  "• ปรับขนาดตัวรถมุมท้ายของ Honda HR-V RS 2025 ทั้ง 7 สี (เบรค/ไม่เบรค) ให้ใหญ่เต็มเลนเท่ากับรุ่น E เป๊ะ 100%",
-    "apkUrl":  "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.82/CarLauncher.apk"
+  "versionCode": 103,
+  "versionName": "0.7.96",
+  "notes": "• ปรับขนาดโมเดลรถด้านหน้ารุ่น Modulo Urban และ RS 2025 ครบทุกสี (21 ภาพ) ให้ใหญ่เต็มกรอบเท่ากับรุ่น EL / E\n• รวมฟีเจอร์ใหม่ทั้งหมดจาก v0.7.95 (FLUX UI, Car Showroom, แผนที่ Tesla, Split-Screen, Road Alerts และโหมดปรับ Layout อิสระ)",
+  "apkUrl": "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.96/CarLauncher.apk"
 }
