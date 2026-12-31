@@ -1,6 +1,6 @@
 {
-  "versionCode": 104,
-  "versionName": "0.7.97",
-  "notes": "• เปลี่ยนมาใช้ Release Keystore ถาวร (CN=FLUX UI) และลดการ Obfuscate ที่กระตุ้น Play Protect เพื่อการติดตั้งและอัปเดต OTA ที่ปลอดภัยและเสถียรขึ้น\n• รวมการปรับขนาดโมเดลรถ Modulo Urban และ RS 2025 ทุกสีให้ใหญ่เต็มกรอบเท่ากับรุ่น EL / E\n• หมายเหตุ: หากติดตั้งทับเวอร์ชันเก่าก่อน v0.7.97 ไม่ได้ กรุณาถอนแอปเดิมออก 1 ครั้งแล้วติดตั้งใหม่ จากนั้นจะอัปเดต OTA ทับได้ตลอดไป",
-  "apkUrl": "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.97/CarLauncher.apk"
+  "versionCode": 105,
+  "versionName": "0.7.98",
+  "notes": "• อัปเกรดหน้าสำรวจ CANBUS ให้เชื่อมต่อและดักค่าสดจากจอ FYT (com.syu.ms.toolkit ทั้งโมดูล CANBUS และ MAIN) พร้อมแยกหมวด # live และ # fyt now ในไฟล์ที่บันทึก\n• เซ็นด้วย Release Keystore ถาวร (CN=FLUX UI) สามารถกดอัปเดตทับ v0.7.97 ได้ทันที",
+  "apkUrl": "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.98/CarLauncher.apk"
 }
