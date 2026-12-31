@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "0.7.98",
-  "notes": "• อัปเกรดหน้าสำรวจ CANBUS ให้เชื่อมต่อและดักค่าสดจากจอ FYT (com.syu.ms.toolkit ทั้งโมดูล CANBUS และ MAIN) พร้อมแยกหมวด # live และ # fyt now ในไฟล์ที่บันทึก\n• เซ็นด้วย Release Keystore ถาวร (CN=FLUX UI) สามารถกดอัปเดตทับ v0.7.97 ได้ทันที",
-  "apkUrl": "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.98/CarLauncher.apk"
+  "versionCode": 106,
+  "versionName": "0.7.99",
+  "notes": "• ผูกสัญญาณ CANBUS จริงของ Honda HR-V (FYT UIS7862 / กล่อง 0298):\n  - มุมพวงมาลัยจริง (fyt main code 41 + fyt canbus code 224) ขยับเส้นเลนถนน 3D ตามพวงมาลัยจริง\n  - ไฟหน้า/ไฟหรี่จริง (fyt main code 4) เปิด-ปิดไฟหน้ารถบนหน้าโฮมอัตโนมัติ\n  - แรงดันแบตเตอรี่ 12V จริงจากรถ (fyt main code 115) แสดงบนการ์ด OBD2 โดยไม่ต้องต่อดองเกิล\n  - แก้บั๊ก code 109 (อัตราสิ้นเปลือง Honda 0298) ที่เคยทำให้แอปเข้าใจผิดว่าเป็นความเร็ว 200 กม./ชม. ตอนจอดรถ",
+  "apkUrl": "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.99/CarLauncher.apk"
 }
