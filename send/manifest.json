@@ -1,0 +1,26 @@
+{
+  "name": "FLUX ส่งพิกัดขึ้นจอรถ",
+  "short_name": "FLUX ส่งพิกัด",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0C11",
+  "theme_color": "#0B0D13",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {
+      "title": "share_title",
+      "text": "share_text",
+      "url": "share_url"
+    }
+  }
+}
