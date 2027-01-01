@@ -1,8 +1,8 @@
 {
-  "versionCode": 108,
-  "versionName": "0.7.101",
-  "notes": "• ปรับขนาดโมเดล RS 2025 สีขาวกับสีอื่นๆ ให้เท่ากันเป๊ะ 100%\n• เปิด/ปิดไฟหน้าและไฟตัดหมอกได้ครบทุกรุ่นทุกสี (E/EL, Modulo Urban, RS 2023, RS 2025)\n• แก้ปัญหากระจกรถรุ่น E/EL สลับดำ-ใสตอนเปิด/ปิดไฟ ให้เข้มสม่ำเสมอเท่ากัน\n• ปรับหน้าตั้งค่าและหน้าอัปเดตออนไลน์ให้สะอาดตาขึ้น (นำข้อความเครดิตใต้ QR ออกแล้ว)",
-  "apkUrl": "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.101/CarLauncher.apk",
-  "sha256": "6d8578c58f0f1410c31009bee6a7cc418842cdffe28ad09899f31b113158a1eb",
+  "versionCode": 109,
+  "versionName": "0.7.102",
+  "notes": "• ใหม่! ระบบ 'ส่งพิกัดจากมือถือขึ้นจอรถ' (ปุ่ม 'ส่งพิกัด' ข้างปุ่มนำทางบนแผนที่):\n  - รองรับทั้ง iPhone และ Android ไม่ต้องลงแอปเพิ่มบนมือถือ\n  - สแกน QR Code ผูกจอรถครั้งเดียว แล้วเพิ่มเว็บไว้หน้าจอโฮมมือถือได้เลย\n  - รองรับลิงก์สั้น Google Maps (maps.app.goo.gl), ลิงก์เต็ม, พิกัด และชื่อสถานที่จาก LINE/Facebook\n  - แสดงแบนเนอร์พิกัดพร้อมระยะทางบนหน้าโฮม กดปุ่มเดียวเปิดนำทางทันที (หรือตั้งให้เปิดนำทางอัตโนมัติได้)",
+  "apkUrl": "https://github.com/passlovefluk555/CarLauncher-HRV-Updates/releases/download/v0.7.102/CarLauncher.apk",
+  "sha256": "519b2c31414a56bda0a511d42320a410b25bd7e7e9bfe82c578338f83d347f16",
   "certSha256": "df9f61220115a218ce88e149010eecb04df8061b11d4177b162af9ca7081be02"
 }
